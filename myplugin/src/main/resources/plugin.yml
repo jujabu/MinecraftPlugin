@@ -1,0 +1,13 @@
+name: MyPlugin
+version: 1.0
+main: com.jujabu.Main
+api-version: 1.21.11
+description: My first Spigot plugin!
+author: jujabu
+commands:
+  yo:
+    description: Makes the player say "yo".
+    usage: /<command>
+  setclass:
+    description: Sets a class for the player.
+    usage: /<command> <className>
